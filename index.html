@@ -32,6 +32,10 @@ button:disabled{opacity:.65;cursor:wait}
 .msg.ok{display:block;background:#eef7f1;border:1px solid #7fb894}
 .msg a{display:inline-block;margin-top:10px;font-weight:700;color:var(--teal-dark)}
 .foot{margin:24px auto 0;max-width:52ch;color:var(--mut);font-size:14px}
+.credit{margin:28px auto 0;padding-top:18px;border-top:1px solid var(--line);color:var(--mut);font-size:14px}
+.credit a{display:inline-flex;align-items:center;gap:6px;color:var(--teal-dark);font-weight:700;text-decoration:none}
+.credit a:hover{text-decoration:underline}
+.credit svg{width:18px;height:18px;fill:#0a66c2;flex:none}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
 </head>
@@ -54,6 +58,7 @@ button:disabled{opacity:.65;cursor:wait}
 <div id="msg" class="msg" role="status" aria-live="polite"></div>
 </section>
 <p class="foot">Não encontrou seu certificado? Procure a coordenação do curso de Biomedicina com sua matrícula, seu nome completo e a comissão em que atuou.</p>
+<p class="credit">Site elaborado por <a href="https://www.linkedin.com/in/gabrielrezende07/" target="_blank" rel="noopener noreferrer" aria-label="Gabriel Rezende no LinkedIn">Gabriel Rezende <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.45 20.45h-3.55v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.47-.9 1.63-1.85 3.36-1.85 3.6 0 4.27 2.37 4.27 5.45v6.29zM5.34 7.43a2.06 2.06 0 1 1 0-4.12 2.06 2.06 0 0 1 0 4.12zM7.12 20.45H3.56V9h3.56v11.45z"/></svg></a></p>
 </main>
 <script>
 {
